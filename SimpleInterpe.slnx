@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SimpleInterpe/SimpleInterpe.vcxproj" Id="835f63c4-5ec9-4ba6-bed1-760a1136c5e6" />
+</Solution>
